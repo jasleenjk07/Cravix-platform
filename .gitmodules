@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/jasleenjk07/campus-food-preorder.git
+[submodule "app"]
+	path = app
+	url = https://github.com/jasleenjk07/Cravix-Android-App.git
